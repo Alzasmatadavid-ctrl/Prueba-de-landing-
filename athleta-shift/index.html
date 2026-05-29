@@ -1,0 +1,544 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Athleta Shift — Método de pérdida de grasa definitivo para hombres de 25 a 45 años. Plan nutricional, entrenamiento estructurado, seguimiento y comunidad privada." />
+  <title>Athleta Shift · Pérdida de Grasa para Hombres</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@700;800&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="css/reset.css" />
+  <link rel="stylesheet" href="css/layout.css" />
+  <link rel="stylesheet" href="css/components.css" />
+  <link rel="stylesheet" href="css/animations.css" />
+</head>
+<body>
+
+  <!-- Barra de progreso de scroll -->
+  <div id="scroll-progress" role="progressbar" aria-label="Progreso de lectura"></div>
+
+  <!-- Fondo 3D fijo -->
+  <div id="canvas-container" aria-hidden="true"></div>
+  <div class="vignette" aria-hidden="true"></div>
+
+  <!-- Contenido principal -->
+  <div id="content">
+
+    <!-- NAV -->
+    <nav role="navigation" aria-label="Navegación principal">
+      <div class="nav-inner container">
+        <a href="#hero" class="nav-logo" aria-label="Athleta Shift - Inicio">
+          ATHLETA <span>SHIFT</span>
+        </a>
+        <ul class="nav-links" role="list">
+          <li><a href="#solucion">Método</a></li>
+          <li><a href="#resultados">Resultados</a></li>
+          <li><a href="#faq">FAQ</a></li>
+          <li><a href="#cta-final" class="btn-cta">Quiero empezar</a></li>
+        </ul>
+      </div>
+    </nav>
+
+    <!-- HERO -->
+    <section id="hero" aria-labelledby="hero-title">
+      <div class="container">
+        <div class="hero-inner">
+
+          <div class="hero-content">
+            <div class="hero-badge" aria-label="Método especializado para hombres de 25 a 45 años">
+              Método de pérdida de grasa &middot; Para hombres 25–45
+            </div>
+
+            <h1 class="hero-title" id="hero-title">
+              Deja de perder el tiempo.<br />
+              Empieza a perder <em>grasa de verdad</em>.
+            </h1>
+
+            <p class="hero-subtitle">
+              Athleta Shift es un sistema completo diseñado para hombres que ya lo han intentado antes y no quieren volver a empezar desde cero. Nutrición, entrenamiento, seguimiento y comunidad privada. Todo junto. Todo estructurado.
+            </p>
+
+            <div class="hero-stats" role="list" aria-label="Estadísticas del método">
+              <div class="stat-item reveal" role="listitem">
+                <span class="stat-number">+840</span>
+                <span class="stat-label">Transformaciones</span>
+              </div>
+              <div class="stat-item reveal reveal-delay-1" role="listitem">
+                <span class="stat-number">16</span>
+                <span class="stat-label">Semanas de método</span>
+              </div>
+              <div class="stat-item reveal reveal-delay-2" role="listitem">
+                <span class="stat-number">4.9</span>
+                <span class="stat-label">Valoración media</span>
+              </div>
+              <div class="stat-item reveal reveal-delay-3" role="listitem">
+                <span class="stat-number">10+</span>
+                <span class="stat-label">Años de experiencia</span>
+              </div>
+            </div>
+
+            <div class="scroll-hint" aria-hidden="true">
+              <span class="scroll-hint-line"></span>
+              Descubre el método
+            </div>
+          </div>
+
+          <div class="hero-form-wrap reveal" aria-labelledby="form-hero-label">
+            <p class="form-intro" id="form-hero-label">Solicita tu plaza ahora</p>
+            <form data-lead="hero" novalidate>
+              <div class="form-group">
+                <label class="form-label" for="hero-nombre">Nombre</label>
+                <input
+                  id="hero-nombre"
+                  class="form-input"
+                  type="text"
+                  name="nombre"
+                  placeholder="Tu nombre"
+                  autocomplete="given-name"
+                  required
+                />
+                <span class="field-error" data-error="nombre" role="alert"></span>
+              </div>
+              <div class="form-group">
+                <label class="form-label" for="hero-email">Email</label>
+                <input
+                  id="hero-email"
+                  class="form-input"
+                  type="email"
+                  name="email"
+                  placeholder="tu@email.com"
+                  autocomplete="email"
+                  required
+                />
+                <span class="field-error" data-error="email" role="alert"></span>
+              </div>
+              <button type="submit" class="btn-cta btn-cta-lg form-submit">
+                Quiero empezar
+              </button>
+            </form>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- EL PROBLEMA -->
+    <section id="problema" aria-labelledby="problema-title">
+      <div class="container">
+        <div class="section-header-center reveal">
+          <span class="section-kicker">El ciclo de fracaso</span>
+          <h2 class="section-title" id="problema-title">
+            ¿Por qué no funciona lo que has<br /><em>probado hasta ahora</em>?
+          </h2>
+          <div class="divider"></div>
+          <p class="section-subtitle">
+            No es falta de voluntad. Es falta de sistema. La mayoría de hombres que quieren perder grasa se mueven en el mismo ciclo que los mantiene estancados.
+          </p>
+        </div>
+
+        <div class="problem-grid">
+          <article class="problem-card reveal reveal-delay-1">
+            <div class="problem-icon" aria-hidden="true">🔄</div>
+            <h3>Dietas que duran dos semanas</h3>
+            <p>
+              Restricción extrema, hambre constante y rebote garantizado. Sin estructura nutricional real, el cuerpo nunca entra en déficit sostenido. Dejas la dieta, recuperas el peso y empiezas otra vez.
+            </p>
+          </article>
+
+          <article class="problem-card reveal reveal-delay-2">
+            <div class="problem-icon" aria-hidden="true">🎯</div>
+            <h3>Entrenamientos sin dirección</h3>
+            <p>
+              Cardio interminable, rutinas copiadas de YouTube, pesas sin progresión. Si tu entrenamiento no está diseñado para preservar músculo mientras pierdes grasa, estás quemando lo que no debes.
+            </p>
+          </article>
+
+          <article class="problem-card reveal reveal-delay-3">
+            <div class="problem-icon" aria-hidden="true">📉</div>
+            <h3>Sin seguimiento, sin resultados</h3>
+            <p>
+              Nadie te dice si lo estás haciendo bien, nadie ajusta el plan cuando te estancas, nadie te empuja cuando bajas la guardia. Sin acompañamiento, el 87% abandona antes de las 8 semanas.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- LA SOLUCIÓN -->
+    <section id="solucion" aria-labelledby="solucion-title">
+      <div class="container">
+        <div class="reveal">
+          <span class="section-kicker">El sistema</span>
+          <h2 class="section-title" id="solucion-title">
+            Athleta Shift no es un programa.<br />
+            Es un <em>sistema de transformación</em>.
+          </h2>
+          <div class="divider"></div>
+          <p class="intro-text">
+            Cinco pilares integrados que trabajan juntos. No se puede retirar ninguno sin que el sistema pierda efectividad. Esto es lo que lo diferencia de todo lo que has probado antes.
+          </p>
+        </div>
+
+        <div class="pillars-grid">
+          <article class="pillar-card reveal reveal-delay-1">
+            <div class="pillar-icon" aria-hidden="true">🥩</div>
+            <h3>Nutrición</h3>
+            <p>Plan personalizado según tu peso, composición corporal y objetivo. Sin contar calorías obsesivamente. Con estructura real.</p>
+          </article>
+
+          <article class="pillar-card reveal reveal-delay-2">
+            <div class="pillar-icon" aria-hidden="true">⚡</div>
+            <h3>Entrenamiento</h3>
+            <p>Protocolo específico para preservar músculo y maximizar la pérdida de grasa. Progresivo, adaptable y medible semana a semana.</p>
+          </article>
+
+          <article class="pillar-card reveal reveal-delay-3">
+            <div class="pillar-icon" aria-hidden="true">📊</div>
+            <h3>Seguimiento</h3>
+            <p>Check-ins semanales. Si algo no funciona, se ajusta de inmediato. Sin esperar. Sin quedarte solo con un PDF.</p>
+          </article>
+
+          <article class="pillar-card reveal reveal-delay-4">
+            <div class="pillar-icon" aria-hidden="true">🔗</div>
+            <h3>Comunidad</h3>
+            <p>Acceso a un grupo privado de hombres en el mismo proceso. Accountability real, no un grupo de WhatsApp que se apaga a los tres días.</p>
+          </article>
+
+          <article class="pillar-card reveal reveal-delay-1">
+            <div class="pillar-icon" aria-hidden="true">🖥️</div>
+            <h3>Plataforma</h3>
+            <p>Plataforma exclusiva con tu plan, tus métricas, tus avances y tu historial. Todo centralizado. Disponible desde cualquier dispositivo.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- CÓMO FUNCIONA -->
+    <section id="como-funciona" aria-labelledby="como-title">
+      <div class="container">
+        <div class="section-header-center reveal">
+          <span class="section-kicker">El proceso</span>
+          <h2 class="section-title" id="como-title">
+            De donde estás ahora<br />a donde <em>quieres llegar</em>
+          </h2>
+          <div class="divider"></div>
+        </div>
+
+        <ol class="steps-list" aria-label="Pasos del proceso">
+          <li class="step-item reveal">
+            <div class="step-number" aria-label="Paso 1">01</div>
+            <div class="step-content">
+              <h3>Solicitas tu plaza</h3>
+              <p>
+                Dejas tu nombre y email. Te contactamos en menos de 24 horas para hacer una valoración inicial gratuita de 20 minutos. Sin compromiso, sin venta agresiva. Solo evaluamos si Athleta Shift tiene sentido para ti ahora mismo.
+              </p>
+            </div>
+          </li>
+
+          <li class="step-item reveal reveal-delay-1">
+            <div class="step-number" aria-label="Paso 2">02</div>
+            <div class="step-content">
+              <h3>Diseñamos tu plan en 72 horas</h3>
+              <p>
+                Con los datos de la valoración, construimos tu plan nutricional y de entrenamiento personalizado. No es genérico. Está diseñado para tu cuerpo, tu ritmo de vida y tu punto de partida real.
+              </p>
+            </div>
+          </li>
+
+          <li class="step-item reveal reveal-delay-2">
+            <div class="step-number" aria-label="Paso 3">03</div>
+            <div class="step-content">
+              <h3>Ejecutas con estructura y soporte</h3>
+              <p>
+                Accedes a la plataforma, al grupo privado y a tu coach asignado. Cada semana hay un check-in para revisar progreso, resolver dudas y ajustar el plan si es necesario. Nadie te deja solo.
+              </p>
+            </div>
+          </li>
+
+          <li class="step-item reveal reveal-delay-3">
+            <div class="step-number" aria-label="Paso 4">04</div>
+            <div class="step-content">
+              <h3>Consigues resultados reales en 16 semanas</h3>
+              <p>
+                En 16 semanas de método estructurado y ejecutado con consistencia, la transformación es visible y medible. No hablamos de "ponerte en forma". Hablamos de composición corporal real. Sin rebote, sin trampa.
+              </p>
+            </div>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- RESULTADOS -->
+    <section id="resultados" aria-labelledby="resultados-title">
+      <div class="container">
+        <div class="section-header-center reveal">
+          <span class="section-kicker">Resultados reales</span>
+          <h2 class="section-title" id="resultados-title">
+            Hombres que dejaron de<br /><em>intentarlo y empezaron a lograrlo</em>
+          </h2>
+          <div class="divider"></div>
+        </div>
+
+        <div class="testimonials-grid">
+
+          <article class="testimonial-card reveal reveal-delay-1">
+            <div class="testimonial-meta">
+              <div class="testimonial-avatar" aria-label="Iniciales de Carlos M.">CM</div>
+              <div>
+                <p class="testimonial-name">Carlos M.</p>
+                <p class="testimonial-age">34 años · Madrid</p>
+              </div>
+            </div>
+            <span class="testimonial-result">−14 kg de grasa</span>
+            <blockquote class="testimonial-quote">
+              "Llevaba cuatro años queriendo perder ese peso. Probé de todo. Con Athleta Shift lo conseguí en 16 semanas. La diferencia es que aquí no estás solo interpretando un PDF — hay alguien detrás que ajusta y empuja cuando hace falta."
+            </blockquote>
+            <p class="testimonial-time">Resultado en 16 semanas</p>
+          </article>
+
+          <article class="testimonial-card reveal reveal-delay-2">
+            <div class="testimonial-meta">
+              <div class="testimonial-avatar" aria-label="Iniciales de Javier R.">JR</div>
+              <div>
+                <p class="testimonial-name">Javier R.</p>
+                <p class="testimonial-age">41 años · Barcelona</p>
+              </div>
+            </div>
+            <span class="testimonial-result">−11 kg de grasa</span>
+            <blockquote class="testimonial-quote">
+              "Trabajo 10 horas al día, tengo familia y poco tiempo. El plan se adaptó a mi realidad, no a la de alguien con el día libre. Bajé 11 kilos sin dejar de comer bien ni volverme loco en el gimnasio."
+            </blockquote>
+            <p class="testimonial-time">Resultado en 14 semanas</p>
+          </article>
+
+          <article class="testimonial-card reveal reveal-delay-3">
+            <div class="testimonial-meta">
+              <div class="testimonial-avatar" aria-label="Iniciales de Marcos T.">MT</div>
+              <div>
+                <p class="testimonial-name">Marcos T.</p>
+                <p class="testimonial-age">28 años · Valencia</p>
+              </div>
+            </div>
+            <span class="testimonial-result">−9 kg de grasa</span>
+            <blockquote class="testimonial-quote">
+              "Estaba en ese punto de 'sé cómo hacerlo pero no lo hago'. El grupo privado y el check-in semanal me dieron la estructura que me faltaba. Hice en 12 semanas lo que no había podido hacer en 3 años."
+            </blockquote>
+            <p class="testimonial-time">Resultado en 12 semanas</p>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- PARA QUIÉN -->
+    <section id="para-quien" aria-labelledby="para-quien-title">
+      <div class="container">
+        <div class="section-header-center reveal">
+          <span class="section-kicker">Perfil ideal</span>
+          <h2 class="section-title" id="para-quien-title">
+            Athleta Shift <em>no es para todos</em>.<br />
+            Comprueba si es para ti.
+          </h2>
+          <div class="divider"></div>
+        </div>
+
+        <div class="fit-grid">
+          <div class="fit-column yes reveal reveal-delay-1">
+            <p class="fit-column-title">Sí es para ti si…</p>
+            <ul role="list">
+              <li class="fit-item">Eres hombre de entre 25 y 45 años con grasa acumulada que quieres eliminar de forma definitiva.</li>
+              <li class="fit-item">Ya has intentado perder peso antes y sabes que sin estructura y seguimiento no funciona.</li>
+              <li class="fit-item">Tienes entre 3 y 5 horas semanales para dedicar al entrenamiento.</li>
+              <li class="fit-item">Estás dispuesto a seguir un plan, incluso cuando no tienes ganas.</li>
+              <li class="fit-item">Buscas resultados reales, no motivación temporal ni trucos rápidos.</li>
+              <li class="fit-item">Valoras el tiempo y quieres que cada semana cuente de verdad.</li>
+            </ul>
+          </div>
+
+          <div class="fit-column no reveal reveal-delay-2">
+            <p class="fit-column-title">No es para ti si…</p>
+            <ul role="list">
+              <li class="fit-item">Buscas una solución rápida o una pastilla mágica que lo haga solo.</li>
+              <li class="fit-item">No estás dispuesto a cambiar nada de lo que haces actualmente.</li>
+              <li class="fit-item">Esperas resultados en dos semanas sin esfuerzo real.</li>
+              <li class="fit-item">Quieres un PDF con ejercicios y listo, sin seguimiento ni apoyo.</li>
+              <li class="fit-item">No puedes comprometerte a un proceso de al menos 16 semanas.</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section id="faq" aria-labelledby="faq-title">
+      <div class="container">
+        <div class="section-header-center reveal">
+          <span class="section-kicker">Preguntas frecuentes</span>
+          <h2 class="section-title" id="faq-title">
+            Todo lo que necesitas<br /><em>saber antes de empezar</em>
+          </h2>
+          <div class="divider"></div>
+        </div>
+
+        <ul class="faq-list" role="list" aria-label="Preguntas frecuentes">
+
+          <li class="faq-item reveal">
+            <button class="faq-trigger" aria-expanded="false">
+              ¿Cuánto tiempo necesito para seguir el método?
+              <span class="faq-icon" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-body" role="region">
+              <div class="faq-body-inner">
+                Entre 3 y 5 horas semanales de entrenamiento más el tiempo de preparar comidas según el plan. El método está diseñado para personas con vidas ocupadas. No necesitas vivir en el gimnasio ni estar pendiente de la báscula a todas horas.
+              </div>
+            </div>
+          </li>
+
+          <li class="faq-item reveal reveal-delay-1">
+            <button class="faq-trigger" aria-expanded="false">
+              ¿Necesito tener un nivel físico previo?
+              <span class="faq-icon" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-body" role="region">
+              <div class="faq-body-inner">
+                No. El protocolo de entrenamiento se adapta a tu nivel actual. Si llevas tiempo sin entrenar o empiezas desde cero, el plan comienza donde estás tú, no donde está el promedio del grupo. La progresión es el eje del método.
+              </div>
+            </div>
+          </li>
+
+          <li class="faq-item reveal reveal-delay-2">
+            <button class="faq-trigger" aria-expanded="false">
+              ¿Qué pasa si me estanco o no veo resultados?
+              <span class="faq-icon" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-body" role="region">
+              <div class="faq-body-inner">
+                Por eso existen los check-ins semanales. Si algo no avanza, lo detectamos y lo ajustamos. Un estancamiento no es un fracaso, es información. El plan cambia cuando el cuerpo cambia. Eso es precisamente lo que diferencia a Athleta Shift de un programa estático.
+              </div>
+            </div>
+          </li>
+
+          <li class="faq-item reveal reveal-delay-3">
+            <button class="faq-trigger" aria-expanded="false">
+              ¿Puedo seguir el método si trabajo muchas horas o viajo?
+              <span class="faq-icon" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-body" role="region">
+              <div class="faq-body-inner">
+                Sí. El plan nutricional se adapta a diferentes contextos (comer fuera, viajes, horarios irregulares) y el entrenamiento puede hacerse en hotel si es necesario. La flexibilidad está diseñada de serie, no es un parche de última hora.
+              </div>
+            </div>
+          </li>
+
+          <li class="faq-item reveal reveal-delay-4">
+            <button class="faq-trigger" aria-expanded="false">
+              ¿Cuándo me contactáis tras dejar mis datos?
+              <span class="faq-icon" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-body" role="region">
+              <div class="faq-body-inner">
+                En menos de 24 horas. Recibirás un mensaje o llamada de un miembro del equipo para hacer la valoración inicial y resolver cualquier duda antes de decidir si entras. Sin presión, sin venta agresiva. Solo una conversación honesta.
+              </div>
+            </div>
+          </li>
+
+        </ul>
+      </div>
+    </section>
+
+    <!-- CTA FINAL -->
+    <section id="cta-final" aria-labelledby="cta-title">
+      <div class="container">
+        <div class="cta-inner">
+          <span class="section-kicker reveal">Último paso</span>
+          <h2 class="section-title reveal" id="cta-title">
+            El momento de decidir<br />es <em>ahora</em>
+          </h2>
+          <div class="divider reveal"></div>
+          <p class="section-subtitle reveal">
+            Deja tu nombre y email. Te contactamos en menos de 24 horas para hacer tu valoración gratuita sin compromiso.
+          </p>
+
+          <div class="hero-form-wrap reveal" style="width:100%;" aria-labelledby="form-final-label">
+            <p class="form-intro" id="form-final-label">Solicita tu valoración gratuita</p>
+            <form data-lead="cta-final" novalidate>
+              <div class="form-group">
+                <label class="form-label" for="final-nombre">Nombre</label>
+                <input
+                  id="final-nombre"
+                  class="form-input"
+                  type="text"
+                  name="nombre"
+                  placeholder="Tu nombre"
+                  autocomplete="given-name"
+                  required
+                />
+                <span class="field-error" data-error="nombre" role="alert"></span>
+              </div>
+              <div class="form-group">
+                <label class="form-label" for="final-email">Email</label>
+                <input
+                  id="final-email"
+                  class="form-input"
+                  type="email"
+                  name="email"
+                  placeholder="tu@email.com"
+                  autocomplete="email"
+                  required
+                />
+                <span class="field-error" data-error="email" role="alert"></span>
+              </div>
+              <button type="submit" class="btn-cta btn-cta-lg form-submit">
+                Quiero mi valoración gratuita
+              </button>
+            </form>
+          </div>
+
+          <p class="trust-line reveal">
+            Sin compromisos &middot; Plazas limitadas &middot; Te contactamos en menos de 24h
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer role="contentinfo">
+      <div class="container">
+        <div class="footer-inner">
+          <a href="#hero" class="footer-logo" aria-label="Athleta Shift - Volver al inicio">
+            ATHLETA SHIFT
+          </a>
+          <nav class="footer-links" aria-label="Enlaces legales">
+            <a href="#" aria-label="Política de privacidad">Privacidad</a>
+            <a href="#" aria-label="Aviso legal">Aviso legal</a>
+            <a href="#" aria-label="Política de cookies">Cookies</a>
+          </nav>
+          <div class="footer-social" aria-label="Redes sociales">
+            <a href="#" aria-label="Instagram de Athleta Shift">Instagram</a>
+            <a href="#" aria-label="YouTube de Athleta Shift">YouTube</a>
+          </div>
+          <p class="footer-copy">
+            &copy; 2025 Athleta Shift. Todos los derechos reservados.
+          </p>
+        </div>
+      </div>
+    </footer>
+
+  </div>
+
+  <!-- TOAST -->
+  <div id="toast" role="alert" aria-live="polite">
+    <p><strong>Perfecto.</strong> Te contactamos en menos de 24 horas. Revisa también tu bandeja de spam.</p>
+  </div>
+
+  <!-- Three.js CDN + escena 3D -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js" defer></script>
+  <script src="js/scene.js" defer></script>
+  <script src="js/interactions.js" defer></script>
+  <script src="js/forms.js" defer></script>
+
+</body>
+</html>
